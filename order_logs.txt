@@ -1,0 +1,48 @@
+[2025-04-14 10:00:58] === NEW REQUEST STARTED ===
+[2025-04-14 10:00:58] Script Path: C:\xampp\htdocs\pet-project\orderform.php
+[2025-04-14 10:00:58] Working Directory: C:\xampp\htdocs\pet-project
+[2025-04-14 10:00:58] Request URI: /pet-project/orderform.php?id=9&price=1200&image=postpages%2Fuploads%2F1740336944_1739781431_image-15.png
+[2025-04-14 10:00:58] Request Method: GET
+[2025-04-14 10:00:58] Session ID: td34e434pptnh8mfnau2pgqug0
+[2025-04-14 10:00:58] Full Session Data: Array
+(
+    [status] => 0
+    [user] => rohitghadi66@gmail.com
+    [Role_id] => 3
+    [cart] => Array
+        (
+        )
+
+    [uid] => 16
+)
+
+[2025-04-14 10:00:58] Full POST Data: Array
+(
+)
+
+[2025-04-14 10:00:58] Full GET Data: Array
+(
+    [id] => 9
+    [price] => 1200
+    [image] => postpages/uploads/1740336944_1739781431_image-15.png
+)
+
+[2025-04-14 10:00:58] Fetching pet details for ID: 9
+[2025-04-14 10:00:58] Pet found: Array
+(
+    [id] => 9
+    [name] => test
+    [category_id] => 1
+    [breed] => laboorer dog
+    [price] => 1200
+    [description] => test
+    [image] => postpages/uploads/1740336944_1739781431_image-15.png
+    [img_status] => 2
+    [age] => 12
+    [environment] => test
+    [food] => test
+    [seller_id] => 1
+)
+
+[2025-04-14 10:00:58] Pet details - Image: postpages/uploads/1740336944_1739781431_image-15.png, Price: 1200, Seller ID: 1, User ID: 16
+[2025-04-14 10:00:58] === RENDERING FORM PAGE ===

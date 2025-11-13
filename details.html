@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Pet Project</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/">
+                <img src="./images/logo.png" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+                aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav mx-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.php">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="foods.html">Food</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+
+
+                </ul>
+                <!-- <form class="d-flex"> -->
+                <button class="btn btn-primary" data-bs-target="#login-form-modal" data-bs-toggle="modal"
+                    type="submit">Log In</button>
+                <!-- </form> -->
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <!-- breadcrumb starts -->
+        <p class="fw-bold fs-3"><i class="fa-solid fa-arrow-left me-2"></i> Back Page</p>
+        <!-- breadcrumb ends -->
+
+        <div class="shadow p-4 p-md-5 position-relative" style="border-radius: 20px;">
+
+            <div class="position-absolute" style="right: 30px; top: 30px">
+                <i class="ph ph-heart fs-2"></i>
+            </div>
+
+            <div class="row gy-5">
+                <div class="col-12 col-md-4">
+                    <img src="./images/dog.png" width="100%" class="img-fluid" alt="">
+                </div>
+                <div class="col-12 col-md-8">
+                    <h3 style="color: #FF8400;" class="fw-bold fs-3">Type - Dog</h3>
+                    <div class="row">
+                        <div class="col-12 col-md-6">
+                            <p class="fs-5 m-0">Breed - <span style="color: #636363;">Labrador</span></p>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p class="fs-5 m-0">Food - <span style="color: #636363;">Milk , Dog Food , Fish</span>
+                            </p>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p class="fs-5 m-0">Environment - <span style="color: #636363;">Cold</span></p>
+                        </div>
+                        <div class="col-12 col-md-6">
+                            <p class="fs-5 m-0">Age - <span style="color: #636363;">2 Years</span></p>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <span class="fw-bold fs-5" style="color: #FF8400;">Description</span>
+                        <p>Description-
+                            When you land on a sample web page or open an email template and see content beginning with
+                            "lorem ipsum," the page creator placed that apparent gibberish there on purpose. Page
+                            layouts look better with something in each section. Web page designers, content writers, and
+                            layout</p>
+                        <p class="fw-bold fs-2">Price - 7999/-</p>
+
+                        <div class="d-flex gap-2">
+                            <button class="btn d-flex align-items-center"
+                                style="background-color: #252525; color: #fff; "><i
+                                    class="ph ph-shopping-cart me-2"></i> Add
+                                to Cart</button>
+                            <button class="btn d-flex align-items-center"
+                                style="background-color: #FF8400; color: #fff;"><i class="ph ph-lightning me-2"></i>Buy
+                                Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- footer starts -->
+    <footer style="background-color: #252525; color: #fff">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">@Bhakti Dhuri@</h5>
+                    <!-- <p style="font-weight: 200" class="text-primary">
+                GROWEZY INFOTECH LIMITED
+              </p> -->
+                    <p><a href="mailto:INFO@PETPAIR.COM" class="text-decoration-none " style="color: #fff;"><i
+                                class="ph ph-suitcase me-2"></i>@PETPAIR.COM</a> </p>
+
+                    <p><a href="" class="text-decoration-none " style="color: #fff;"><i
+                                class="ph ph-suitcase me-2"></i>HTTPS://PETPAIR.COM</a> </p>
+                    <p><a href="tel:+91 99200 09908" class="text-decoration-none " style="color: #fff;"><i
+                                class="ph ph-suitcase me-2"></i>+91
+                            8767741181</a> </p>
+                </div>
+                <div class="col-lg-4" style="font-weight: 200">
+                    <p style="font-weight: 700">Official Info</p>
+                    <p style="border: 3px solid #F25025; width: 70px" class="rounded"></p>
+                    <ul class="fa-ul">
+                        <li class="mb-3">
+                            <span class="fa-li"><i class="fa-solid fa-location-dot"></i></span>srm college kudal, Maharashtra, India.
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <div class="row my-3 my-lg-0">
+                        <div class="col-6" style="font-weight: 200">
+                            <p style="font-weight: 700">Company</p>
+                            <p style="border: 3px solid #F25025; width: 70px" class="rounded"></p>
+                            <p><a href="index.html" class="text-decoration-none " style="color: #fff;">Home</a></p>
+                            <p><a href="about.html" class="text-decoration-none " style="color: #fff;">About</a></p>
+                            <p><a href="contact.html" class="text-decoration-none " style="color: #fff;">Contact</a></p>
+                            <p><a href="mission-vision.html" class="text-decoration-none " style="color: #fff;">Mission
+                                    & Vision</a></p>
+                            <p><a href="services.html" class="text-decoration-none " style="color: #fff;">Our
+                                    Services</a></p>
+
+                        </div>
+                        <div class="col-6" style="font-weight: 200">
+                            <p style="font-weight: 700">Important</p>
+                            <p style="border: 3px solid #F25025; width: 70px" class="rounded"></p>
+                            <p>Privacy Policy</p>
+                            <p>Terms & Condition</p>
+                            <p>Project Overview</p>
+                            <!-- <p>Result Finder</p>
+                  <p>Explore Tools</p> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer ends -->
+
+    <!-- login form modal starts -->
+    <div class="modal fade" id="login-form-modal" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content " style="border-radius: 20px;">
+
+                <div class="modal-body ">
+                    <div class="row align-items-center">
+                        <div class="col-6">
+                            <div class="p-5">
+                                <h3 class="text-primary text-center fw-bold fs-1">
+                                    Log In
+                                </h3>
+                                <p style="color: #636363;" class="text-center">"Welcome Back! Your Pets Await!"</p>
+                                <div>
+                                    <div class="form-floating mb-3">
+                                        <input type="email" style="border-radius: 10px;" class="form-control"
+                                            id="floatingInput" placeholder="name@example.com">
+                                        <label for="floatingInput">Email address</label>
+                                    </div>
+                                    <div class="form-floating mb-3">
+                                        <input type="email" style="border-radius: 10px;" class="form-control"
+                                            id="floatingInput" placeholder="name@example.com">
+                                        <label for="floatingInput">Password</label>
+                                        <span style="font-size: 12px; color: #FF8400;">Forgot Password?</span>
+                                    </div>
+                                </div>
+                                <button data-bs-dismiss="modal" data-bs-target="#logged-form-modal"
+                                    data-bs-toggle="modal" style="width: 100%;"
+                                    class="px-1 fs-6  btn btn-primary text-white login-continue-btn">
+                                    Continue
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <img src="./images/login-form-image.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- login form modal ends -->
+
+    <!-- register modal starts -->
+    <div class="modal fade" id="register-form-modal" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content " style="border-radius: 20px;">
+
+                <div class="modal-body ">
+                    <div class="row p-4 p-md-5">
+                        <div class="d-flex flex-column justify-content-center">
+                            <h3 class="text-primary text-center fw-bold fs-1">
+                                Register
+                            </h3>
+                            <p style="color: #636363;" class="text-center">"Welcome Back! Your Pets Await!"</p>
+
+                            <div>
+                                <div class="row">
+                                    <div class="col-12 col-md-6">
+                                        <div class="form-floating mb-3">
+                                            <input type="email" style="border-radius: 10px;" class="form-control"
+                                                id="floatingInput" placeholder="name@example.com">
+                                            <label for="floatingInput">First Name</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <div class="form-floating mb-3">
+                                            <input type="email" style="border-radius: 10px;" class="form-control"
+                                                id="floatingInput" placeholder="name@example.com">
+                                            <label for="floatingInput">Last Name</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <div class="form-floating mb-3">
+                                            <input type="email" style="border-radius: 10px;" class="form-control"
+                                                id="floatingInput" placeholder="name@example.com">
+                                            <label for="floatingInput">Email Id</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <div class="form-floating mb-3">
+                                            <input type="email" style="border-radius: 10px;" class="form-control"
+                                                id="floatingInput" placeholder="name@example.com">
+                                            <label for="floatingInput">Phone No</label>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <button data-bs-dismiss="modal" style="width: 100%;"
+                                            data-bs-target="#password-form-modal" data-bs-toggle="modal"
+                                            class="px-1 py-2 fs-6  btn btn-primary text-white">
+                                            Continue
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- register modal ends -->
+
+    <!-- register password modal starts -->
+    <div class="modal fade" id="password-form-modal" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content " style="border-radius: 20px;">
+
+                <div class="modal-body ">
+                    <div class="row p-4 p-md-5">
+                        <div class="d-flex flex-column justify-content-center">
+                            <h3 class="text-primary text-center fw-bold fs-1">
+                                Register
+                            </h3>
+                            <p style="color: #636363;" class="text-center">"Welcome Back! Your Pets Await!"</p>
+
+                            <div>
+                                <div class="row">
+                                    <div class="col-12 ">
+                                        <div class="form-floating mb-3">
+                                            <input type="email" style="border-radius: 10px;" class="form-control"
+                                                id="floatingInput" placeholder="name@example.com">
+                                            <label for="floatingInput">New Password</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 ">
+                                        <div class="form-floating mb-3">
+                                            <input type="password" class="form-control" id="floatingPassword"
+                                                placeholder="Password" style="border-radius: 10px;">
+                                            <label for="floatingPassword">Password</label>
+                                            <!-- Eye icon to toggle password visibility -->
+                                            <button type="button"
+                                                class="btn btn-link position-absolute top-50 end-0 translate-middle-y pe-2"
+                                                class="togglePassword">
+                                                <!-- <i class="ph ph-eye me-2" style="color: #686868;"></i> -->
+                                            </button>
+                                        </div>
+
+                                    </div>
+
+                                    <div>
+                                        <button data-bs-dismiss="modal" data-bs-target="#complete-form-modal"
+                                            data-bs-toggle="modal" style="width: 100%;"
+                                            class="px-1 py-2 fs-6  btn btn-primary text-white">
+                                            Create Password
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- register modal ends -->
+
+    <!-- logged password modal starts -->
+    <div class="modal fade" id="logged-form-modal" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content " style="border-radius: 20px;">
+
+                <div class="modal-body ">
+                    <div class="row p-4 p-md-5">
+                        <div class="d-flex flex-column justify-content-center">
+                            <h3 class="text-primary text-center fw-bold fs-1">
+                                <img src="./images/okay.png" alt="">
+                            </h3>
+                            <h2 style="color: #FF8400;" class="text-center">Pawsome! </h2>
+                            <h3 style=" color: #636363;" class="text-center">You’ve Logged In Successfully!</h3>
+
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- logged password modal ends -->
+
+    <!-- logged password modal starts -->
+    <div class="modal fade" id="complete-form-modal" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content " style="border-radius: 20px;">
+
+                <div class="modal-body ">
+                    <div class="row p-4 p-md-5">
+                        <div class="d-flex flex-column justify-content-center">
+                            <h3 class="text-primary text-center fw-bold fs-1">
+                                <img src="./images/okay.png" alt="">
+                            </h3>
+                            <h2 style="color: #FF8400;" class="text-center">Pawsome! </h2>
+                            <h3 style=" color: #636363;" class="text-center">You’ve Registered Successfully!</h3>
+
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- logged password modal ends -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+
+</body>
+
+</html>
